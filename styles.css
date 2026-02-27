@@ -1,0 +1,64 @@
+/* Стили для сайта */
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #000;
+    color: white;
+    text-align: center;
+}
+
+/* Стиль для заголовка */
+header {
+    background-color: rgba(0, 0, 0, 0.7);
+    padding: 10px;
+    color: white;
+    font-size: 2em;
+}
+
+/* Контейнер для картинок */
+.image-container {
+    width: 100%;
+    height: 100vh;  /* Весь экран по высоте */
+    overflow: hidden;
+    position: relative;
+}
+
+/* Лента с картинками */
+.image-strip {
+    display: flex;
+    animation: scrollImage 30s linear infinite; /* Прокрутка картинок */
+}
+
+/* Каждая картинка */
+.image {
+    width: 100vw; /* Ширина картинки на весь экран */
+    height: auto;
+}
+
+/* Анимация прокручивания */
+@keyframes scrollImage {
+    0% {
+        transform: translateX(0); /* Начальная позиция */
+    }
+    100% {
+        transform: translateX(-100%); /* Конечная позиция */
+    }
+}
+
+/* Стили для картинки внизу */
+.bottom-image-container {
+    margin-top: 20px; /* Отступ сверху, чтобы картинка была не совсем прижата к предыдущему блоку */
+    text-align: center; /* Центрируем картинку */
+}
+
+.bottom-image {
+    width: 100%; /* Картинка будет растягиваться на всю ширину */
+    height: auto;
+}
+
+footer {
+    background-color: rgba(0, 0, 0, 0.7);
+    padding: 10px;
+    color: white;
+}
